@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Twinverse Goshen | Eco NFT Marketplace</title>
+<style>
+:root{--ink:#102b20;--muted:#60766a;--purple:#176b45;--violet:#3b9866;--green:#168653;--lime:#c8f36b;--line:#c8d9ce;--bg:#dce9df}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#d7e5d9 0%,#edf4ed 28%,#b8d0bd 55%,#e7f0e8 78%,#c1d8c6 100%);background-attachment:fixed;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:11px 15px;font-weight:750}.top{background:linear-gradient(115deg,#0b3525,#176b45 48%,#0c3024);color:white;padding:17px max(18px,calc((100% - 1120px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px;position:sticky;top:0;z-index:5}.brand{font-weight:900;font-size:19px;letter-spacing:.3px}.brand span{color:#c6a1ff}.tag{color:#c8f5a1;font-size:11px;letter-spacing:1.5px;display:block}.wrap{max-width:1120px;margin:auto;padding:20px 16px 100px}.hero{border-radius:24px;padding:30px;color:white;background:linear-gradient(120deg,#0c3928,#176b45 48%,#2c8053);display:grid;grid-template-columns:1.3fr .7fr;gap:15px;align-items:center;overflow:hidden}.hero h1{font-size:clamp(29px,5vw,48px);line-height:1.04;margin:10px 0}.hero p{color:#e1d9f4;max-width:650px;line-height:1.55}.hero-art{text-align:center;font-size:95px;filter:drop-shadow(0 0 22px #8bf7d9)}.eyebrow{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#c7f58c;font-weight:850}.primary{background:linear-gradient(100deg,#6728c7,#8e36d4);color:white}.soft{background:#eee6fb;color:#5c279d}.outline{background:white;border:1px solid var(--line);color:var(--ink)}.greenbtn{background:#e4f7e9;color:#126d40}.section{margin:25px 0}.head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin-bottom:13px}.head h2{margin:0;font-size:23px}.head p{margin:4px 0 0;color:var(--muted);font-size:13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}.stat,.panel,.card{background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 5px 20px #25104a08}.stat{padding:14px}.stat b{display:block;font-size:22px}.stat small{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{overflow:hidden}.art{height:190px;display:grid;place-items:center;background:linear-gradient(135deg,#0c432e,#218354,#9dc77e);color:#fff;font-size:76px;position:relative}.art:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 35%,#8ff9ff99,transparent 22%),radial-gradient(circle at 70% 70%,#ffd6ff77,transparent 25%);pointer-events:none}.cardbody{padding:15px}.row{display:flex;justify-content:space-between;align-items:center;gap:8px}.pill{background:#f0e9fb;color:#642ca9;border-radius:99px;padding:5px 10px;font-size:11px;font-weight:800}.muted{color:var(--muted);font-size:13px}.card h3{margin:10px 0 7px;font-size:18px}.traits{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.trait{font-size:11px;border:1px solid var(--line);background:#faf9fc;border-radius:99px;padding:5px 8px}.price{font-size:21px;font-weight:900;color:#6427b6}.specials{margin:12px 0;padding:12px;background:#f4effb;border-radius:12px}.specials b{display:block;margin-bottom:6px}.special-line{font-size:12px;display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dashed #d9cce8}.notice{background:#eef8e9;border:1px solid #d4ebc8;color:#315d2a;padding:13px 15px;border-radius:13px;font-size:13px;line-height:1.5;margin:13px 0}.warning{background:#fff5df;border-color:#f3dfaa;color:#76520a}.view{display:none}.view.active{display:block}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin:17px 0}.tabs button{background:#eeeaf4;color:#696176}.tabs button.active{background:var(--purple);color:white}.panel{padding:18px;margin:13px 0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:800}.field input,.field select,.field textarea{width:100%;border:1px solid #ddd5e8;border-radius:11px;padding:12px;background:white}.field textarea{min-height:95px;resize:vertical}.hint{font-size:11px;color:var(--muted)}.bottom{position:fixed;bottom:0;left:0;right:0;background:#f5fbf6;border-top:1px solid var(--line);display:flex;justify-content:center;padding:7px 5px calc(7px + env(safe-area-inset-bottom));z-index:6}.nav{width:min(700px,100%);display:grid;grid-template-columns:repeat(4,1fr);gap:4px}.nav button{background:white;color:#777184;font-size:11px;padding:7px 3px}.nav button strong{display:block;font-size:20px}.nav button.active{color:var(--purple);background:#f5efff}.rank{display:grid;grid-template-columns:42px 1fr auto;gap:10px;align-items:center;padding:12px;border-bottom:1px solid var(--line)}.rankno{font-size:20px;font-weight:900;color:#7b36bb}.bar{height:7px;border-radius:20px;background:#eee9f3;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#61b96e,#b5dc53)}footer{text-align:center;color:#8a8496;font-size:11px;padding:25px 0}
+@media(max-width:650px){.hero{grid-template-columns:1fr;padding:23px}.hero-art{display:none}.grid{grid-template-columns:1fr}.art{height:205px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.stats{gap:7px}.stat{padding:10px}.stat b{font-size:18px}.wrap{padding:13px 11px 95px}}
+
+.modal{display:none;position:fixed;inset:0;background:#100b20b8;z-index:20;padding:18px;align-items:center;justify-content:center}
+.modal.open{display:flex}.modalbox{background:#fff;width:min(560px,100%);max-height:88vh;overflow:auto;border-radius:20px;padding:20px;box-shadow:0 18px 70px #0005}
+.choices{display:grid;gap:8px}.choice{display:block;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-weight:700;font-size:14px}
+.choice input{margin-right:7px;accent-color:var(--purple)}.choice small{display:block;color:var(--muted);font-weight:400;margin:4px 0 0 24px}
+
+
+/* Metallic emerald finish and drifting translucent cloud watermark layer */
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.2;background:linear-gradient(115deg,transparent 0%,#fff 18%,transparent 31%,#fff 49%,transparent 62%,#6b9878 80%,transparent 100%);background-size:220% 100%;animation:metalSheen 24s linear infinite}
+#cloudLayer{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:1}
+.cloudmark{position:absolute;color:#fff;font-size:clamp(42px,8vw,90px);opacity:.13;filter:blur(.35px);text-shadow:0 2px 14px #164b31;white-space:nowrap;animation:cloudDrift var(--dur) ease-in-out infinite alternate;left:var(--x);top:var(--y)}
+@keyframes cloudDrift{0%{transform:translate3d(-4vw,0,0) scale(.9)}50%{transform:translate3d(5vw,-2vh,0) scale(1.08)}100%{transform:translate3d(11vw,2vh,0) scale(.96)}}
+@keyframes metalSheen{0%{background-position:100% 0}100%{background-position:-120% 0}}
+.wrap,.top,.bottom{z-index:2}.top{position:sticky;top:0}.wrap{position:relative}.bottom{position:fixed}
+.chainbox{margin-top:12px;padding:11px 12px;border-radius:12px;background:#edf7ef;border:1px solid #c8dfcd;font-size:12px;line-height:1.5}
+.chainbox a{color:#126d45;font-weight:800;overflow-wrap:anywhere}
+
+@media(prefers-reduced-motion:reduce){body:before,.cloudmark{animation:none!important}}\n</style></head><body>
+<div id="cloudLayer" aria-hidden="true">
+  <span class="cloudmark" style="--x:4%;--y:13%;--dur:31s">☁</span>
+  <span class="cloudmark" style="--x:68%;--y:22%;--dur:38s">☁</span>
+  <span class="cloudmark" style="--x:24%;--y:48%;--dur:34s">☁</span>
+  <span class="cloudmark" style="--x:78%;--y:67%;--dur:42s">☁</span>
+  <span class="cloudmark" style="--x:8%;--y:82%;--dur:36s">☁</span>
+  <span class="cloudmark" style="--x:48%;--y:91%;--dur:40s">☁</span>
+</div>
+<header class="top"><div class="brand">✦ TWINVERSE <span>GOSHEN NFT</span><small class="tag">ECO-COLLECT • CREATE • RESTORE</small></div><div style="font-size:11px;color:#d7c9ee">PI NETWORK · DEMO</div></header>
+<main class="wrap">
+<section class="hero"><div><div class="eyebrow">Digital ownership with a living purpose</div><h1>Collect art.<br>Grow a greener world.</h1><p>Twinverse Goshen brings digital creativity together with environmental action. Discover eco-inspired collections, submit original creations and projects, and help build a community where creativity supports a healthier planet.</p><button class="primary" onclick="show('explore')">Explore collections →</button> <button class="outline" onclick="show('submit')">Submit your creation</button></div><div class="hero-art">🌍 ✦ 🌱</div></section>
+<div class="stats"><div class="stat"><b>5</b><small>Curated collections</small></div><div class="stat"><b>25</b><small>Unique demo variations</small></div><div class="stat"><b>🌿</b><small>Planet-positive focus</small></div></div>
+<div class="tabs" id="tabs"><button class="active" data-v="home" onclick="show('home')">Home</button><button data-v="explore" onclick="show('explore')">Explore</button><button data-v="submit" onclick="show('submit')">Submit</button><button data-v="ranking" onclick="show('ranking')">Eco Ranking</button></div>
+<section id="home" class="view active">
+<div class="section"><div class="head"><div><h2>Five signature collections</h2><p>Each collection celebrates a different dimension of our shared world.</p></div><button class="soft" onclick="show('explore')">See 25 variations</button></div><div class="grid" id="collections"></div></div>
+<div class="notice">🌱 <b>Our marketplace principle:</b> digital creativity should inspire real-world care. Creators are encouraged to connect submissions with biodiversity, clean water, waste reduction, renewable energy, restoration or environmental education.</div>
+</section>
+<section id="explore" class="view">
+<div class="head"><div><h2>Explore all NFT variations</h2><p>25 unique demo designs across five collections. Normal editions are available only while stock lasts.</p></div></div>
+<div class="formgrid" style="margin-bottom:13px"><div class="field"><label>Search</label><input id="q" placeholder="Search collection, colour, trait…" oninput="renderExplore()"></div><div class="field"><label>Rarity</label><select id="rarity" onchange="renderExplore()"><option value="">All rarities</option><option>Legendary</option><option>Epic</option><option>Rare</option><option>Uncommon</option><option>Common</option></select></div></div><div class="grid" id="nfts"></div>
+</section>
+<section id="submit" class="view">
+<div class="head"><div><h2>Creator & Eco-Project Submission</h2><p>Submit an NFT design, environmental initiative or both for moderator review.</p></div></div>
+<div class="notice"><b>How submission works:</b> Enter your email and details. Your submission is sent for review; nothing is published automatically. After the marketplace is connected to its secure account service, an OTP will be sent to your email and you will receive access to your private creator section. <b>This offline demo does not send real OTP emails.</b></div>
+<form class="panel formgrid" id="submitForm">
+<div class="field"><label>Your name / creator name *</label><input name="name" required placeholder="Display name"></div>
+<div class="field"><label>Email address *</label><input name="email" type="email" required placeholder="you@example.com"></div>
+<div class="field"><label>Submission type *</label><select name="kind"><option>NFT artwork / collection</option><option>Environmental project</option><option>NFT + environmental project</option></select></div>
+<div class="field"><label>Environmental theme *</label><select name="theme"><option>Biodiversity & wildlife</option><option>Forest / ecosystem restoration</option><option>Clean water & ocean health</option><option>Waste reduction / circular economy</option><option>Renewable energy / climate action</option><option>Sustainable agriculture</option><option>Environmental education</option><option>Other — explain below</option></select></div>
+<div class="field"><label>Title / project name *</label><input name="title" required placeholder="Name your creation or project"></div>
+<div class="field"><label>Proposed price (π), if NFT</label><input name="price" type="number" min="0" step="0.01" placeholder="e.g. 50"></div>
+<div class="field full"><label>Describe the creation and its environmental purpose *</label><textarea name="description" required placeholder="What does it represent? What positive environmental action, awareness or learning does it encourage?"></textarea></div>
+<div class="field"><label>Environmental impact / measurable goal</label><input name="impact" placeholder="e.g. 100 saplings monitored"></div>
+<div class="field"><label>Proof / portfolio / project link</label><input name="proof" type="url" placeholder="https://..."></div>
+<div class="field full"><label>Why should Twinverse Goshen feature this?</label><textarea name="reason" placeholder="Originality, community value, conservation contribution…"></textarea></div>
+<div class="field full"><label><input type="checkbox" required style="width:auto"> I confirm this submission is original or that I have permission to submit it, and the information is accurate.</label></div>
+<div class="field full"><button class="primary" type="submit">Send submission for review</button><span class="hint">Demo submissions are stored only in this browser. Production requires a secure server, moderator dashboard and email OTP provider.</span></div>
+</form>
+<div class="panel"><h3>My submission status (this device)</h3><div id="mySubs" class="muted">Submit with your email to see your local demo record here.</div></div>
+</section>
+<section id="ranking" class="view">
+<div class="head"><div><h2>Twinverse Eco-Leaderboard</h2><p>Recognition for meaningful participation, creativity and environmental contribution.</p></div></div>
+<div class="notice">🏆 Rankings are designed to reward verified positive impact—not simply the number or price of NFTs. In the live marketplace, impact evidence and moderator review will be required before eco-points are awarded.</div>
+<div class="panel"><h3>Community ranking — illustrative demo</h3><div id="ranks"></div></div>
+<div class="grid"><div class="panel"><h3>How eco-points can be earned</h3><p class="muted">Verified restoration activity, clean-up drives, waste reduction, water conservation, biodiversity support, environmental learning and constructive community participation.</p></div><div class="panel"><h3>Fair ranking principles</h3><p class="muted">Evidence-based scoring, moderator validation, transparent criteria, anti-spam checks and periodic review. NFT purchases alone do not guarantee a high rank.</p></div></div>
+</section>
+
+<div id="enquiryModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="enquiryTitle">
+  <div class="modalbox">
+    <div class="row"><h2 id="enquiryTitle" style="margin:0">NFT Enquiry</h2><button class="outline" type="button" onclick="closeEnquiry()">✕</button></div>
+    <p class="muted">Choose the edition and enter your email. Your email app will open with the message addressed to Twinversenft@gmail.com.</p>
+    <div id="enquiryContent"></div>
+  </div>
+</div>
+
+<footer>© Twinverse Goshen · Digital creativity for ecological awareness · Demo prototype — not a live Pi marketplace</footer>
+</main>
+<nav class="bottom"><div class="nav"><button class="active" data-nav="home" onclick="show('home')"><strong>⌂</strong>Home</button><button data-nav="explore" onclick="show('explore')"><strong>◇</strong>Explore</button><button data-nav="submit" onclick="show('submit')"><strong>＋</strong>Submit</button><button data-nav="ranking" onclick="show('ranking')"><strong>♛</strong>Ranking</button></div></nav>
+<script>
+const collections=[
+{name:'Cosmic World',icon:'✦',desc:'A reminder that Earth is one home in a vast and interconnected cosmos.',theme:'Climate awareness'},
+{name:'Digital Earth',icon:'🌍',desc:'Digital interpretations of our planet, its ecosystems and shared responsibility.',theme:'Planet care'},
+{name:'Sacred Geometry',icon:'✺',desc:'Patterns inspired by balance, proportion, cycles and nature’s mathematics.',theme:'Nature patterns'},
+{name:'Nature Kingdom',icon:'🌿',desc:'Celebrating forests, biodiversity, oceans and the living world.',theme:'Biodiversity'},
+{name:'Twinverse Galaxy',icon:'🪐',desc:'A future-facing collection connecting innovation with sustainable living.',theme:'Sustainable future'}];
+const colours=['Gold','Silver','Purple','Blue','Green'],rarities=['Legendary','Epic','Rare','Uncommon','Common'],caps={Legendary:5,Epic:10,Rare:15,Uncommon:20,Common:25},bases=[50,40,30,20,10];
+const special=[['First Mint',2],['Genesis Creator Mark',3],['Eco Pioneer Attribute',4],['Twinverse Signature',5],['Planet Guardian Edition',6]];
+const symbols=['Spiral','Infinity','Pi','Tree of Life','Orbit'];const backgrounds=['Galaxy','Earth Horizon','Nebula','Ocean','Forest'];const patterns=['Golden Spiral','Fibonacci','Geometric','Fractal','Leaf Vein'];const environments=['Cosmic','Natural','Digital','Metaphysical','Regenerative'];
+const nfts=[];collections.forEach((c,ci)=>colours.forEach((col,vi)=>{let r=rarities[(ci+vi)%5];nfts.push({id:String(1+ci*5+vi).padStart(3,'0'),collection:c.name,title:c.name+' — '+col+' Edition',colour:col,rarity:r,cap:caps[r],price:bases[vi],traits:[['Background',backgrounds[(ci+vi)%5]],['Colour',col],['Environment',environments[(ci+vi)%5]],['Energy',['Solar','Lunar','Stellar','Quantum','Bioenergy'][(ci+vi)%5]],['Pattern',patterns[(ci+vi)%5]],['Animation',['Glowing','Rotating','Pulsating','Flowing','Static'][(ci+vi)%5]],['Frame',['Bronze','Silver','Gold','Platinum','Living Green'][(ci+vi)%5]],['Symbol',symbols[(ci+vi)%5]],['Edition',['Genesis','Classic','Special','Limited','Eco-Origin'][(ci+vi)%5]]],special:special,icon:c.icon,ci,vi})}));
+function art(n){return `<div class="art"><span>${n.icon}</span></div>`}
+function card(n){return `<article class="card">${art(n)}<div class="cardbody"><div class="row"><span class="pill">${n.rarity}</span><span class="muted">#${n.id} · Supply cap ${n.cap}</span></div><h3>${n.title}</h3><div class="traits">${n.traits.map(t=>`<span class="trait">${t[0]}: ${t[1]}</span>`).join('')}</div><div class="specials"><b>Optional specially minted attributes</b>${n.special.map(s=>`<div class="special-line"><span>${s[0]}</span><strong>${s[1]}× base price</strong></div>`).join('')}<div class="hint" style="margin-top:7px">Choose a special attribute when placing an enquiry. The applicable multiplier is shown above; special editions are created and minted specially and are not instant-delivery items.</div></div><div class="row"><span class="price">${n.price} π</span><span class="muted">Normal: while stocks last</span></div>
+<div class="chainbox"><b>On-chain verification</b><br><span>Network: Polygon / Ethereum · Status: Awaiting mint record</span><br><span class="muted">A live token link will appear here after this exact NFT is minted. Buyers should verify the contract, token ID and ownership on the linked explorer.</span><br><a href="https://opensea.io/item/polygon/0xc70c5c0bcb129488eee6fea737f0ba3205695984/1" target="_blank" rel="noopener">View supplied OpenSea Polygon example ↗</a><br><span class="hint">Example reference only — not proof that this Twinverse listing has been minted.</span></div>
+<button class="primary" style="width:100%;margin-top:10px" onclick="enquire('${n.id}')">Enquire / Request purchase</button></div></article>`}
+function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));document.querySelectorAll('[data-v]').forEach(b=>b.classList.toggle('active',b.dataset.v===id));document.querySelectorAll('[data-nav]').forEach(b=>b.classList.toggle('active',b.dataset.nav===id));window.scrollTo({top:0,behavior:'smooth'});if(id==='explore')renderExplore();if(id==='ranking')renderRanks();if(id==='submit')renderSubs()}
+document.getElementById('collections').innerHTML=collections.map((c,i)=>`<article class="card"><div class="art" style="background:linear-gradient(135deg,${['#19245b,#6d2b9e,#d64fae','#075c66,#2b9c83,#b5dc62','#43226d,#a34ab4,#f2a9d4','#145d43,#7caf4b,#d8dc83','#15234e,#5331a5,#b84eae'][i]})">${c.icon}</div><div class="cardbody"><span class="pill">${c.theme}</span><h3>${c.name}</h3><p class="muted">${c.desc}</p><button class="soft" onclick="show('explore')">Explore variations →</button></div></article>`).join('');
+function renderExplore(){let q=(document.getElementById('q').value||'').toLowerCase(),r=document.getElementById('rarity').value;let a=nfts.filter(n=>(!r||n.rarity===r)&&(`${n.title} ${n.traits.flat().join(' ')}`).toLowerCase().includes(q));document.getElementById('nfts').innerHTML=a.map(card).join('')||'<div class="panel">No matching variations.</div>'}
+let pendingNFT = null;
+function enquire(id){
+  pendingNFT = nfts.find(x => x.id === id);
+  if (!pendingNFT) return;
+  const n = pendingNFT;
+  const choices = [
+    `<label class="choice"><input type="radio" name="specialChoice" value="-1" checked> Normal edition — base price ${n.price} π <small>Available while stocks last</small></label>`,
+    ...n.special.map((s,i)=>`<label class="choice"><input type="radio" name="specialChoice" value="${i}"> ${s[0]} — ${s[1]}× base price <small>Specially minted · not instant delivery</small></label>`)
+  ].join('');
+  document.getElementById('enquiryContent').innerHTML = `
+    <div class="row"><div><span class="pill">${n.rarity}</span><h3 style="margin:8px 0 2px">${n.title}</h3><div class="muted">NFT #${n.id} · Base price ${n.price} π</div></div></div>
+    <div class="chainbox"><b>Market comparison reference · 21 Nov 2026</b><br>Example OpenSea listing: <b>0.01 WETH</b>. Using your stated PI reference of <b>$0.052</b> and ETH/WETH near <b>$1,622</b>, this is approximately <b>$16.22 ≈ 311.9 PI</b>. This is an indicative comparison, not a Twinverse NFT price or a live quote.</div>
+    <form id="enquiryForm">
+      <div class="field" style="margin-top:15px"><label>Select edition</label><div class="choices">${choices}</div></div>
+      <div class="field" style="margin-top:14px"><label>Your email address *</label><input id="buyerEmail" type="email" required placeholder="you@example.com"></div>
+      <div class="notice" id="pricePreview">Estimated price: ${n.price} π · Normal edition, subject to remaining stock.</div>
+      <button class="primary" type="submit" style="width:100%">Open email to Twinverse Goshen</button>
+      <button class="outline" type="button" style="width:100%;margin-top:8px" onclick="closeEnquiry()">Cancel</button>
+    </form>`;
+  document.getElementById('enquiryModal').classList.add('open');
+  document.querySelectorAll('input[name="specialChoice"]').forEach(el=>el.addEventListener('change',updateEnquiryPrice));
+  document.getElementById('enquiryForm').addEventListener('submit',sendEnquiryEmail);
+}
+function updateEnquiryPrice(){
+  if(!pendingNFT)return;
+  const k=Number(document.querySelector('input[name="specialChoice"]:checked').value);
+  const mult=k<0?1:pendingNFT.special[k][1];
+  const price=pendingNFT.price*mult;
+  document.getElementById('pricePreview').textContent = k<0
+    ? `Estimated price: ${price} π · Normal edition, subject to remaining stock.`
+    : `Estimated price: ${price} π (${mult}×) · Specially minted; not an instant-delivery item.`;
+}
+function closeEnquiry(){document.getElementById('enquiryModal').classList.remove('open');pendingNFT=null}
+function sendEnquiryEmail(e){
+  e.preventDefault();
+  const n=pendingNFT;
+  if(!n)return;
+  const buyerEmail=document.getElementById('buyerEmail').value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(buyerEmail)){alert('Please enter a valid email address.');return}
+  const k=Number(document.querySelector('input[name="specialChoice"]:checked').value);
+  const mult=k<0?1:n.special[k][1], final=n.price*mult;
+  const attribute=k<0?'Normal edition':n.special[k][0];
+  const availability=k<0?'Normal NFT requested; availability is subject to remaining stock.':'Special edition requested; it will be specially minted and is not an instant-delivery item.';
+  const subject='Twinverse NFT Enquiry — '+n.title;
+  const body='Hello Twinverse Goshen,\n\nI would like to enquire about this NFT:\n'+
+    'NFT: '+n.title+' (ID #'+n.id+')\nCollection: '+n.collection+'\nRarity: '+n.rarity+
+    '\nEdition type: '+attribute+'\nBase price: '+n.price+' Pi\nApplicable multiplier: '+mult+'x'+
+    '\nEstimated price: '+final+' Pi\nAvailability: '+availability+
+    '\n\nMy email: '+buyerEmail+'\n\nPlease share the next steps. I understand this is an enquiry only; no payment or NFT minting has taken place.\n\nThank you.';
+  const records=JSON.parse(localStorage.getItem('tg_enquiries')||'[]');
+  records.unshift({id:Date.now(),nft:n.title,email:buyerEmail,attribute,mult,price:final,status:'Email enquiry prepared'});
+  localStorage.setItem('tg_enquiries',JSON.stringify(records));
+  closeEnquiry();
+  window.location.href='mailto:Twinversenft@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+}
+
+document.getElementById('submitForm').addEventListener('submit',e=>{e.preventDefault();let f=Object.fromEntries(new FormData(e.target).entries());f.id=Date.now();f.status='Pending moderator review';let a=JSON.parse(localStorage.getItem('tg_submissions')||'[]');a.unshift(f);localStorage.setItem('tg_submissions',JSON.stringify(a));localStorage.setItem('tg_last_email',f.email);e.target.reset();renderSubs();alert('Submission received in this browser demo. It is pending moderator review. OTP email login and secure creator dashboard will be enabled when the server and email verification service are connected.')});
+function renderSubs(){let email=localStorage.getItem('tg_last_email');let a=JSON.parse(localStorage.getItem('tg_submissions')||'[]').filter(x=>!email||x.email===email);document.getElementById('mySubs').innerHTML=a.length?a.map(x=>`<div class="panel"><b>${x.title}</b><div class="muted">${x.kind} · ${x.theme}</div><span class="pill">${x.status}</span></div>`).join(''):'No submissions recorded on this device yet.'}
+function renderRanks(){let a=[['Green Horizon Collective',980,'Restoration & biodiversity'],['Ocean Keepers',910,'Clean water initiatives'],['Circular Creators',865,'Waste reduction'],['Forest Futures',820,'Tree and habitat care'],['Eco Learner Network',760,'Environmental education']];document.getElementById('ranks').innerHTML=a.map((x,i)=>`<div class="rank"><div class="rankno">${['🥇','🥈','🥉','4','5'][i]}</div><div><b>${x[0]}</b><div class="muted">${x[2]}</div><div class="bar"><i style="width:${x[1]/10}%"></i></div></div><b>${x[1]} pts</b></div>`).join('')}
+renderExplore();renderRanks();renderSubs();
+</script></body></html>
